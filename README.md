@@ -11,3 +11,11 @@ Gethub,agile board,markdown
 #branching strategy 
 main: stable code
 feature branches: individual feature 
+
+Stakeholder Names – Hostel Management System
+Admin
+Warden
+Student
+Accountant
+Hostel Staff
+Parents / Guardians
